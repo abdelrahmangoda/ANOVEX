@@ -1,0 +1,212 @@
+{
+  "dataset_name": "CIC-DDoS2019",
+  "dataset_doi": "10.17632/ssnc74xm6r.1",
+  "quality": {
+    "rows": 431371,
+    "columns": 79,
+    "missing_values": 0,
+    "infinite_values": 0,
+    "duplicate_rows": 5449
+  },
+  "class_distribution": [
+    {
+      "class": "Attack",
+      "count": 333540
+    },
+    {
+      "class": "Benign",
+      "count": 97831
+    }
+  ],
+  "label_distribution": [
+    {
+      "label": "DrDoS_NTP",
+      "count": 121368
+    },
+    {
+      "label": "TFTP",
+      "count": 98917
+    },
+    {
+      "label": "Benign",
+      "count": 97831
+    },
+    {
+      "label": "Syn",
+      "count": 49373
+    },
+    {
+      "label": "UDP",
+      "count": 18090
+    },
+    {
+      "label": "DrDoS_UDP",
+      "count": 10420
+    },
+    {
+      "label": "UDP-lag",
+      "count": 8872
+    },
+    {
+      "label": "MSSQL",
+      "count": 8523
+    },
+    {
+      "label": "DrDoS_MSSQL",
+      "count": 6212
+    },
+    {
+      "label": "DrDoS_DNS",
+      "count": 3669
+    },
+    {
+      "label": "DrDoS_SNMP",
+      "count": 2717
+    },
+    {
+      "label": "LDAP",
+      "count": 1906
+    },
+    {
+      "label": "DrDoS_LDAP",
+      "count": 1440
+    },
+    {
+      "label": "Portmap",
+      "count": 685
+    },
+    {
+      "label": "NetBIOS",
+      "count": 644
+    },
+    {
+      "label": "DrDoS_NetBIOS",
+      "count": 598
+    },
+    {
+      "label": "UDPLag",
+      "count": 55
+    },
+    {
+      "label": "WebDDoS",
+      "count": 51
+    }
+  ],
+  "protocol_distribution": [
+    {
+      "protocol": "UDP (17)",
+      "code": 17,
+      "count": 312668
+    },
+    {
+      "protocol": "TCP (6)",
+      "code": 6,
+      "count": 116951
+    },
+    {
+      "protocol": "HOPOPT (0)",
+      "code": 0,
+      "count": 1752
+    }
+  ],
+  "feature_comparison": [
+    {
+      "feature": "Protocol",
+      "benign_median": 6.0,
+      "benign_mean": 9.9434,
+      "attack_median": 17.0,
+      "attack_mean": 15.1235
+    },
+    {
+      "feature": "Flow Duration",
+      "benign_median": 21504.0,
+      "benign_mean": 11701128.3805,
+      "attack_median": 107226.0,
+      "attack_mean": 7438022.4564
+    },
+    {
+      "feature": "Total Fwd Packets",
+      "benign_median": 2.0,
+      "benign_mean": 8.6822,
+      "attack_median": 6.0,
+      "attack_mean": 28.6728
+    },
+    {
+      "feature": "Total Backward Packets",
+      "benign_median": 2.0,
+      "benign_mean": 9.1204,
+      "attack_median": 0.0,
+      "attack_mean": 0.522
+    },
+    {
+      "feature": "Fwd Packets Length Total",
+      "benign_median": 70.0,
+      "benign_mean": 1089.4585,
+      "attack_median": 2064.0,
+      "attack_mean": 11859.5044
+    },
+    {
+      "feature": "Bwd Packets Length Total",
+      "benign_median": 96.0,
+      "benign_mean": 7181.7013,
+      "attack_median": 0.0,
+      "attack_mean": 5.3691
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "benign_median": 5598.2905,
+      "benign_mean": 3647384.4288,
+      "attack_median": 13215.697,
+      "attack_mean": 94295852.4473
+    },
+    {
+      "feature": "Flow Packets/s",
+      "benign_median": 189.7983,
+      "benign_mean": 104089.9793,
+      "attack_median": 37.3902,
+      "attack_mean": 133317.2785
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "benign_median": 7009.6665,
+      "benign_mean": 361030.4976,
+      "attack_median": 35657.0,
+      "attack_mean": 928590.8169
+    },
+    {
+      "feature": "Flow IAT Std",
+      "benign_median": 12071.528,
+      "benign_mean": 1039103.2507,
+      "attack_median": 59389.7585,
+      "attack_mean": 1522984.7003
+    },
+    {
+      "feature": "Packet Length Mean",
+      "benign_median": 40.4,
+      "benign_mean": 81.7365,
+      "attack_median": 440.0,
+      "attack_mean": 406.5415
+    },
+    {
+      "feature": "Packet Length Std",
+      "benign_median": 15.3362,
+      "benign_mean": 100.9692,
+      "attack_median": 0.0,
+      "attack_mean": 11.7564
+    },
+    {
+      "feature": "SYN Flag Count",
+      "benign_median": 0.0,
+      "benign_mean": 0.0022,
+      "attack_median": 0.0,
+      "attack_mean": 0.0
+    },
+    {
+      "feature": "ACK Flag Count",
+      "benign_median": 0.0,
+      "benign_mean": 0.2026,
+      "attack_median": 0.0,
+      "attack_mean": 0.1687
+    }
+  ]
+}
