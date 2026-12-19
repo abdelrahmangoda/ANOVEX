@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Data & runtime DBs
+cicddos2019_dataset.csv
+ai/datasets/raw/*.csv
+ai/datasets/processed/*.csv
+backend/data/*.db
+backend/data/*.sqlite
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & IDE
+.env
+.env.local
+.DS_Store
+Thumbs.db
