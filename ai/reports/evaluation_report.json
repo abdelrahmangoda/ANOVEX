@@ -19,7 +19,7 @@
   "models": {
     "full_isolation_forest": {
       "model_name": "Mahalanobis-Envelope-Full-77F",
-      "training_time_seconds": 0.78,
+      "training_time_seconds": 1.02,
       "calibrated_raw_threshold": 2.424764,
       "validation_metrics": {
         "accuracy": 0.9044,
@@ -1331,7 +1331,7 @@
     },
     "manual_isolation_forest": {
       "model_name": "Mahalanobis-Envelope-Manual-14F",
-      "training_time_seconds": 0.37,
+      "training_time_seconds": 0.48,
       "calibrated_raw_threshold": 1.831063,
       "validation_metrics": {
         "accuracy": 0.872,
@@ -2584,7 +2584,7 @@
         "false_positive_rate": 0.0939,
         "roc_auc": 0.9704,
         "pr_auc": 0.9955,
-        "training_time_seconds": 0.78
+        "training_time_seconds": 1.02
       },
       {
         "model_name": "PCA-Autoencoder-Full-77F",
@@ -2594,7 +2594,7 @@
         "false_positive_rate": 0.0978,
         "roc_auc": 0.726,
         "pr_auc": 0.9454,
-        "training_time_seconds": 1.15
+        "training_time_seconds": 1.34
       },
       {
         "model_name": "IsolationForest-Full-77F",
@@ -2604,7 +2604,7 @@
         "false_positive_rate": 0.1002,
         "roc_auc": 0.8598,
         "pr_auc": 0.9575,
-        "training_time_seconds": 17.44
+        "training_time_seconds": 27.32
       }
     ],
     "manual_schema": [
@@ -2616,7 +2616,7 @@
         "false_positive_rate": 0.0812,
         "roc_auc": 0.9567,
         "pr_auc": 0.992,
-        "training_time_seconds": 0.37
+        "training_time_seconds": 0.48
       },
       {
         "model_name": "IsolationForest-Manual-14F",
@@ -2626,7 +2626,7 @@
         "false_positive_rate": 0.1006,
         "roc_auc": 0.9252,
         "pr_auc": 0.9823,
-        "training_time_seconds": 15.8
+        "training_time_seconds": 26.8
       },
       {
         "model_name": "PCA-Autoencoder-Manual-14F",
@@ -2636,7 +2636,7 @@
         "false_positive_rate": 0.1027,
         "roc_auc": 0.8474,
         "pr_auc": 0.9668,
-        "training_time_seconds": 0.4
+        "training_time_seconds": 0.5
       }
     ]
   },

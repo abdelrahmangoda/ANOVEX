@@ -1,0 +1,23 @@
+{
+  "XGBoost":{
+    "accuracy":0.9549112793,
+    "balanced_accuracy":0.6258941262,
+    "macro_f1":0.6338415091,
+    "weighted_f1":0.9529345102,
+    "training_seconds":243.4019418999
+  },
+  "Random Forest":{
+    "accuracy":0.9448928904,
+    "balanced_accuracy":0.6758016912,
+    "macro_f1":0.6301453358,
+    "weighted_f1":0.946617357,
+    "training_seconds":82.5101799
+  },
+  "Logistic Regression":{
+    "accuracy":0.7859957491,
+    "balanced_accuracy":0.5623582405,
+    "macro_f1":0.3623615223,
+    "weighted_f1":0.8224720807,
+    "training_seconds":570.5308694
+  }
+}
